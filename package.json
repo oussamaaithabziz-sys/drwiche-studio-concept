@@ -1,0 +1,10 @@
+{
+  "name": "drwiche-studio-concept",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check app.js && node --check studio.js && node --check garments.js && node --check shoes.js && node --check server.mjs"
+  }
+}
